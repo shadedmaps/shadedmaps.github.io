@@ -369,10 +369,10 @@
                 48.20720208633202
             ],
             "extentCoords": [
-                16.317964381030816,
-                48.17351484701247,
-                16.42567358613183,
-                48.24337604372828
+                16.266541474615636,
+                48.13967282739168,
+                16.468644887971088,
+                48.27464679110237
             ],
             "zoomLevel": 12,
             "maxZoomLevel": 18,
@@ -385,17 +385,17 @@
             "raster_resolution": "0.5",
             "raster_units": "m",
             "city_state_coords": "Vienna, Austria [48\u00b012'N, 16\u00b022'E] [30000 x 30000 pixels, 1 pixel = 0.5 m]",
-            "nativeEPSG": 31286,
-            "nativeProj4": "+proj=tmerc +lat_0=0 +lon_0=16.3333333333333 +k=1 +x_0=750000 +y_0=0 +ellps=bessel +units=m +no_defs",
+            "nativeEPSG": null,
+            "nativeProj4": "+proj=tmerc +lat_0=0 +lon_0=16.3333333333333 +k=1 +x_0=0 +y_0=-5000000 +ellps=bessel +units=m +no_defs",
             "nativeCenterCoords": [
-                752947.7500000007,
-                5341118.000000001
+                2542.75,
+                340922.75
             ],
             "nativeBounds": [
-                748947.7499999999,
-                5337235.75,
-                756947.7500000014,
-                5345000.250000002
+                -4957.25,
+                333422.75,
+                10042.75,
+                348422.75
             ],
             "cogUrl": "https://dj22dj8wh8n7s.cloudfront.net/cog_rasters/cities/AUSTRIA_WIEN_RGBA_cs_raster.tif",
             "vectorGeoJsonUrl": "https://dj22dj8wh8n7s.cloudfront.net/vector_geojson/cities/AUSTRIA_WIEN_RGBA_cs_vector.geojson.gz"
